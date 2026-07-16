@@ -23,3 +23,8 @@ R1=10 R2=20 R3=25 R4=30 R5=55
 
 No forwarding yet, so I put NOP instructions between dependent ones to avoid
 data hazards. Want to add forwarding later.
+
+## Output waveform
+Registers getting updated as the program runs (R4 becomes 30, R5 becomes 55):
+
+![waveform](output_waveform.png)
